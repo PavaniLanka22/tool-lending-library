@@ -1,0 +1,70 @@
+@import "./styles/layout.css";
+@import "./styles/sidebar.css";
+@import "./styles/header.css";
+@import "./styles/hero.css";
+@import "./styles/search.css";
+@import "./styles/stats.css";
+@import "./styles/table.css";
+@import "./styles/modal.css";
+@import "./styles/footer.css";
+@import "./styles/responsive.css";
+@import "./styles/analytics.css";
+
+.error-state{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    gap:16px;
+
+    min-height:280px;
+
+    padding:32px;
+
+    background:#fff;
+
+    border:1px solid #E2E8F0;
+
+    border-radius:22px;
+
+    text-align:center;
+
+    box-shadow:0 10px 30px rgba(15,23,42,.06);
+}
+
+.error-icon{
+    width:56px;
+    height:56px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    border-radius:50%;
+
+    background:#F1F5F9;
+
+    color:#0F172A;
+
+    font-size:28px;
+    font-weight:800;
+}
+
+.error-state h2{
+    margin:0;
+
+    color:#0F172A;
+
+    font-size:22px;
+}
+
+.error-state p{
+    max-width:520px;
+
+    margin:0;
+
+    color:#64748B;
+
+    line-height:1.6;
+}
+

@@ -1,0 +1,55 @@
+/* ==========================================
+   FOOTER
+========================================== */
+
+.footer {
+  width: 100%;
+  padding: 24px 0 8px;
+  margin-top: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  border-top: 1px solid #e5e7eb;
+  color: #64748b;
+  font-size: 13px;
+}
+
+/* ==========================================
+   FOOTER TEXT
+========================================== */
+
+.footer p {
+  margin: 0;
+  color: #64748b;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.footer span {
+  color: #94a3b8;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media (max-width: 700px) {
+  .footer {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 22px 0 10px;
+    text-align: center;
+  }
+}
+
+@media (max-width: 420px) {
+  .footer p,
+  .footer span {
+    font-size: 12px;
+  }
+}

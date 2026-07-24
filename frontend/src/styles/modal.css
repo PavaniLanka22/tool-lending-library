@@ -1,0 +1,531 @@
+/* ===========================
+   MODAL OVERLAY
+=========================== */
+
+.modal-overlay{
+position:fixed;
+inset:0;
+background:rgba(15,23,42,.55);
+backdrop-filter:blur(8px);
+display:flex;
+align-items:center;
+justify-content:center;
+padding:30px;
+z-index:1000;
+animation:fadeIn .25s ease;
+}
+
+/* ===========================
+   MODAL CARD
+=========================== */
+
+.modal-card{
+width:100%;
+max-width:720px;
+background:#fff;
+border-radius:28px;
+overflow:hidden;
+box-shadow:0 30px 80px rgba(15,23,42,.25);
+animation:popup .3s ease;
+}
+
+/* ===========================
+   HEADER
+=========================== */
+
+.modal-header{
+padding:28px 34px;
+display:flex;
+justify-content:space-between;
+align-items:flex-start;
+border-bottom:1px solid #eef2f7;
+}
+
+.modal-header h2{
+font-size:28px;
+font-weight:800;
+color:#0f172a;
+margin-bottom:6px;
+}
+
+.modal-header p{
+font-size:15px;
+color:#64748b;
+}
+
+/* ===========================
+   CLOSE BUTTON
+=========================== */
+
+.close-btn{
+width:42px;
+height:42px;
+border:none;
+background:#f8fafc;
+border-radius:12px;
+cursor:pointer;
+font-size:22px;
+font-weight:700;
+transition:.25s;
+}
+
+.close-btn:hover{
+background:#e2e8f0;
+transform:rotate(90deg);
+}
+
+.close-btn:focus-visible{
+outline:none;
+box-shadow:0 0 0 4px rgba(37,99,235,.18);
+}
+
+/* ===========================
+   FORM
+=========================== */
+
+.modal-card form{
+padding:34px;
+}
+
+.form-grid{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:24px;
+margin-bottom:24px;
+}
+
+.form-group{
+display:flex;
+flex-direction:column;
+gap:10px;
+}
+
+.form-group label{
+font-size:14px;
+font-weight:700;
+letter-spacing:.2px;
+color:#334155;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea{
+width:100%;
+padding:15px 18px;
+border:1px solid #dbe4f0;
+border-radius:16px;
+font-size:15px;
+background:#fff;
+outline:none;
+transition:.25s;
+}
+
+.form-group textarea{
+resize:none;
+min-height:130px;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus{
+border-color:#2563eb;
+box-shadow:0 0 0 4px rgba(37,99,235,.15);
+}
+
+/* ===========================
+   VALIDATION
+=========================== */
+
+.input-error{
+border:2px solid #ef4444 !important;
+background:#fef2f2;
+}
+
+.input-error:focus{
+border-color:#dc2626 !important;
+box-shadow:0 0 0 4px rgba(239,68,68,.15);
+}
+
+.error-text{
+display:block;
+margin-top:6px;
+font-size:13px;
+font-weight:600;
+color:#dc2626;
+line-height:1.4;
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+
+.modal-footer{
+margin-top:30px;
+display:flex;
+justify-content:flex-end;
+gap:16px;
+}
+
+.btn-outline{
+height:52px;
+padding:0 28px;
+border:none;
+border-radius:14px;
+background:#f1f5f9;
+color:#0f172a;
+font-size:15px;
+font-weight:600;
+cursor:pointer;
+transition:.25s;
+}
+
+.btn-outline:hover{
+background:#e2e8f0;
+}
+
+.btn-outline:focus-visible{
+outline:none;
+box-shadow:0 0 0 4px rgba(37,99,235,.18);
+}
+
+.btn-primary{
+height:52px;
+padding:0 30px;
+border:none;
+border-radius:14px;
+background:linear-gradient(135deg,#2563eb,#4f46e5);
+color:#fff;
+font-size:15px;
+font-weight:700;
+cursor:pointer;
+transition:.25s;
+}
+
+.btn-primary:hover{
+transform:translateY(-2px);
+box-shadow:0 16px 30px rgba(37,99,235,.30);
+}
+
+.btn-primary:focus-visible{
+outline:none;
+box-shadow:
+0 0 0 4px rgba(37,99,235,.18),
+0 16px 30px rgba(37,99,235,.28);
+}
+
+.btn-primary:disabled{
+opacity:.6;
+cursor:not-allowed;
+}
+
+/* ===========================
+   DELETE MODAL
+=========================== */
+
+.delete-modal{
+width:420px;
+background:#fff;
+border-radius:22px;
+padding:32px;
+text-align:center;
+box-shadow:0 25px 60px rgba(15,23,42,.18);
+animation:popup .25s ease;
+}
+
+.delete-modal h2{
+margin:0;
+font-size:28px;
+font-weight:700;
+color:#0f172a;
+}
+
+.delete-modal p{
+margin:18px 0 30px;
+font-size:16px;
+line-height:1.6;
+color:#64748b;
+}
+
+.delete-modal strong{
+color:#2563eb;
+font-weight:700;
+}
+
+.delete-actions{
+display:flex;
+justify-content:center;
+gap:16px;
+}
+
+.btn-danger{
+height:52px;
+padding:0 28px;
+border:none;
+border-radius:14px;
+background:#ef4444;
+color:#fff;
+font-size:15px;
+font-weight:600;
+cursor:pointer;
+transition:.25s;
+}
+
+.btn-danger:hover{
+background:#dc2626;
+transform:translateY(-2px);
+}
+
+.btn-danger:focus-visible{
+outline:none;
+box-shadow:0 0 0 4px rgba(239,68,68,.18);
+}
+
+/* ===========================
+   ANIMATIONS
+=========================== */
+
+@keyframes popup{
+
+from{
+opacity:0;
+transform:scale(.94);
+}
+
+to{
+opacity:1;
+transform:scale(1);
+}
+
+}
+
+@keyframes fadeIn{
+
+from{
+opacity:0;
+}
+
+to{
+opacity:1;
+}
+
+}
+
+/* ===========================
+   MOBILE
+=========================== */
+
+@media(max-width:768px){
+
+.modal-card{
+max-width:100%;
+}
+
+.form-grid{
+grid-template-columns:1fr;
+}
+
+.modal-footer{
+flex-direction:column;
+}
+
+.btn-primary,
+.btn-outline,
+.btn-danger{
+width:100%;
+}
+
+.delete-actions{
+flex-direction:column;
+}
+
+}
+
+/* ===========================
+   Validation
+=========================== */
+
+.input-error{
+
+border:1px solid #ef4444 !important;
+
+box-shadow:0 0 0 3px rgba(239,68,68,.12);
+
+}
+
+.error-text{
+
+margin-top:6px;
+
+font-size:13px;
+
+font-weight:500;
+
+color:#ef4444;
+
+display:block;
+
+}
+
+/* ===========================
+   Loading Button
+=========================== */
+
+.btn-primary{
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+gap:10px;
+
+}
+
+.btn-loader{
+
+width:18px;
+
+height:18px;
+
+border:2px solid rgba(255,255,255,.35);
+
+border-top-color:#fff;
+
+border-radius:50%;
+
+animation:spin .7s linear infinite;
+
+}
+
+@keyframes spin{
+
+to{
+
+transform:rotate(360deg);
+
+}
+
+}
+
+/* ===========================
+   DELETE MODAL ICON
+=========================== */
+
+.delete-icon{
+
+width:74px;
+
+height:74px;
+
+margin:0 auto 20px;
+
+border-radius:50%;
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+background:#FEF2F2;
+
+color:#DC2626;
+
+font-size:34px;
+
+}
+
+/* ===========================
+   DELETE BUTTON
+=========================== */
+
+.btn-danger{
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+gap:10px;
+
+min-width:150px;
+
+}
+
+.btn-danger:disabled{
+
+opacity:.65;
+
+cursor:not-allowed;
+
+}
+
+/* ===========================
+   FORM VALIDATION
+=========================== */
+
+.form-group input.input-error,
+.form-group select.input-error,
+.form-group textarea.input-error {
+  border-color: #b91c1c;
+  background: #fef2f2;
+  box-shadow: 0 0 0 3px rgba(185, 28, 28, 0.1);
+}
+
+.form-group input.input-error:focus,
+.form-group select.input-error:focus,
+.form-group textarea.input-error:focus {
+  border-color: #991b1b;
+  box-shadow: 0 0 0 4px rgba(185, 28, 28, 0.12);
+}
+
+.field-error {
+  color: #b91c1c;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.field-help {
+  color: #64748b;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+/* ===========================
+   BUTTON LOADER
+=========================== */
+
+.btn-loader {
+  width: 16px;
+  height: 16px;
+  border: 2px solid rgba(255, 255, 255, 0.45);
+  border-top-color: #ffffff;
+  border-radius: 50%;
+  animation: buttonSpin 0.7s linear infinite;
+  display: inline-block;
+  vertical-align: middle;
+  margin-right: 8px;
+}
+
+@keyframes buttonSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+}
+
+.btn-primary:disabled,
+.btn-outline:disabled,
+.close-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}

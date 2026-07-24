@@ -1,0 +1,638 @@
+/* ==========================================
+   GLOBAL RESPONSIVE FOUNDATION
+========================================== */
+
+html {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+body {
+  width: 100%;
+  min-width: 0;
+  overflow-x: hidden;
+}
+
+#root {
+  width: 100%;
+  min-width: 0;
+  overflow-x: hidden;
+}
+
+/* ==========================================
+   LARGE DESKTOP
+========================================== */
+
+@media (max-width: 1400px) {
+
+  .container {
+    max-width: 100%;
+    padding-left: 28px;
+    padding-right: 28px;
+  }
+
+}
+
+/* ==========================================
+   DESKTOP / SMALL LAPTOP
+========================================== */
+
+@media (max-width: 1200px) {
+
+  /* ------------------------------------------
+     MAIN CONTENT
+  ------------------------------------------ */
+
+  .main-content {
+    margin-left: 250px;
+    padding-left: 20px;
+  }
+
+  .container {
+    padding: 32px 24px;
+  }
+
+  /* ------------------------------------------
+     ANALYTICS
+  ------------------------------------------ */
+
+  .analytics-section {
+    grid-template-columns: 1fr;
+  }
+
+}
+
+/* ==========================================
+   TABLET
+========================================== */
+
+@media (max-width: 1024px) {
+
+  /* ------------------------------------------
+     SIDEBAR
+  ------------------------------------------ */
+
+  .sidebar {
+    width: 220px;
+  }
+
+  .main-content {
+    margin-left: 220px;
+    padding-left: 16px;
+  }
+
+  /* ------------------------------------------
+     CONTAINER
+  ------------------------------------------ */
+
+  .container {
+    padding: 28px 20px;
+  }
+
+  /* ------------------------------------------
+     HEADER
+  ------------------------------------------ */
+
+  .header {
+    padding: 22px 24px;
+  }
+
+  .header-left h1 {
+    font-size: 26px;
+  }
+
+  /* ------------------------------------------
+     HERO
+  ------------------------------------------ */
+
+  .hero {
+    padding: 32px;
+  }
+
+  .hero-left h1 {
+    font-size: 42px;
+  }
+
+  /* ------------------------------------------
+     SEARCH
+  ------------------------------------------ */
+
+  .search-toolbar {
+    gap: 14px;
+  }
+
+  /* ------------------------------------------
+     TABLE
+  ------------------------------------------ */
+
+  .table-card {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .tool-table {
+    min-width: 850px;
+  }
+
+}
+
+/* ==========================================
+   MOBILE / TABLET
+========================================== */
+
+@media (max-width: 900px) {
+
+  /* ------------------------------------------
+     APP LAYOUT
+  ------------------------------------------ */
+
+  .app-layout {
+    display: block;
+    width: 100%;
+  }
+
+  /* ------------------------------------------
+     SIDEBAR
+  ------------------------------------------ */
+
+  .sidebar {
+    position: relative;
+    top: auto;
+    left: auto;
+
+    width: 100%;
+    min-height: auto;
+
+    padding: 18px 20px;
+
+    display: block;
+  }
+
+  .sidebar-top {
+    width: 100%;
+  }
+
+  .sidebar-logo {
+    justify-content: flex-start;
+  }
+
+  .sidebar-nav {
+    width: 100%;
+
+    display: flex;
+    flex-wrap: wrap;
+
+    gap: 8px;
+
+    margin-top: 18px;
+  }
+
+  .sidebar-nav a {
+    flex: 1 1 auto;
+
+    min-width: 120px;
+
+    justify-content: center;
+
+    padding: 11px 14px;
+  }
+
+  .sidebar-user {
+    display: none;
+  }
+
+  /* ------------------------------------------
+     MAIN CONTENT
+  ------------------------------------------ */
+
+  .main-content {
+    width: 100%;
+
+    margin-left: 0;
+    padding-left: 0;
+  }
+
+  /* ------------------------------------------
+     CONTAINER
+  ------------------------------------------ */
+
+  .container {
+    width: 100%;
+    max-width: 100%;
+
+    padding: 24px 20px 30px;
+  }
+
+  /* ------------------------------------------
+     HEADER
+  ------------------------------------------ */
+
+  .header {
+    width: 100%;
+
+    padding: 20px;
+
+    gap: 20px;
+  }
+
+  .header-left {
+    min-width: 0;
+  }
+
+  .header-left h1 {
+    font-size: 24px;
+  }
+
+  .header-left p {
+    font-size: 13px;
+  }
+
+  /* ------------------------------------------
+     HERO
+  ------------------------------------------ */
+
+  .hero {
+    display: flex;
+    flex-direction: column;
+
+    gap: 30px;
+
+    padding: 30px;
+  }
+
+  .hero-left {
+    width: 100%;
+  }
+
+  .hero-right {
+    width: 100%;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 14px;
+  }
+
+  .hero-stat {
+    width: 100%;
+  }
+
+  /* ------------------------------------------
+     SEARCH TOOLBAR
+  ------------------------------------------ */
+
+  .search-toolbar {
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: stretch;
+  }
+
+  .search-box {
+    width: 100%;
+  }
+
+  .add-btn {
+    width: 100%;
+
+    justify-content: center;
+  }
+
+  /* ------------------------------------------
+     SECTION TITLE
+  ------------------------------------------ */
+
+  .section-title {
+    flex-direction: row;
+
+    align-items: center;
+
+    gap: 12px;
+  }
+
+  .section-title h2 {
+    font-size: 28px;
+  }
+
+  /* ------------------------------------------
+     ANALYTICS SECTION
+  ------------------------------------------ */
+
+  .analytics-section {
+    grid-template-columns: 1fr;
+
+    gap: 20px;
+  }
+
+}
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media (max-width: 700px) {
+
+  /* ------------------------------------------
+     SIDEBAR
+  ------------------------------------------ */
+
+  .sidebar {
+    padding: 16px;
+  }
+
+  .sidebar-logo h2 {
+    font-size: 20px;
+  }
+
+  .sidebar-logo p {
+    font-size: 11px;
+  }
+
+  .sidebar-nav {
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 8px;
+  }
+
+  .sidebar-nav a {
+    min-width: 0;
+
+    padding: 11px 8px;
+
+    font-size: 13px;
+  }
+
+  /* ------------------------------------------
+     HEADER
+  ------------------------------------------ */
+
+  .header {
+    display: flex;
+    flex-direction: column;
+
+    align-items: stretch;
+
+    padding: 18px 16px;
+  }
+
+  .header-left h1 {
+    font-size: 22px;
+  }
+
+  .header-right {
+    width: 100%;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+  }
+
+  .profile-card {
+    flex: 1;
+  }
+
+  /* ------------------------------------------
+     CONTAINER
+  ------------------------------------------ */
+
+  .container {
+    padding: 20px 16px 28px;
+  }
+
+  /* ------------------------------------------
+     HERO
+  ------------------------------------------ */
+
+  .hero {
+    padding: 24px 20px;
+
+    border-radius: 20px;
+  }
+
+  .hero-left h1 {
+    font-size: 34px;
+
+    line-height: 1.12;
+  }
+
+  .hero-left p {
+    font-size: 14px;
+
+    line-height: 1.7;
+  }
+
+  .hero-btn {
+    width: 100%;
+
+    justify-content: center;
+  }
+
+  .hero-right {
+    grid-template-columns: 1fr;
+
+    gap: 10px;
+  }
+
+  .hero-stat {
+    padding: 16px;
+  }
+
+  /* ------------------------------------------
+     SECTION TITLE
+  ------------------------------------------ */
+
+  .section-title {
+    flex-direction: column;
+
+    align-items: flex-start;
+
+    margin-top: 10px;
+  }
+
+  .section-title h2 {
+    font-size: 25px;
+  }
+
+  /* ------------------------------------------
+     TABLE
+  ------------------------------------------ */
+
+  .table-card {
+    width: 100%;
+
+    overflow-x: auto;
+
+    border-radius: 16px;
+
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .tool-table {
+    min-width: 800px;
+  }
+
+  /* ------------------------------------------
+     ANALYTICS
+  ------------------------------------------ */
+
+  .analytics-card {
+    padding: 20px;
+  }
+
+  .chart-card,
+  .recent-activity-card {
+    padding: 22px;
+  }
+
+}
+
+/* ==========================================
+   SMALL MOBILE
+========================================== */
+
+@media (max-width: 480px) {
+
+  /* ------------------------------------------
+     SIDEBAR
+  ------------------------------------------ */
+
+  .sidebar-nav {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .sidebar-nav a {
+    font-size: 12px;
+
+    gap: 6px;
+  }
+
+  /* ------------------------------------------
+     HEADER
+  ------------------------------------------ */
+
+  .header-left h1 {
+    font-size: 20px;
+  }
+
+  .profile-card {
+    padding: 8px;
+  }
+
+  .profile-info h4 {
+    font-size: 13px;
+  }
+
+  .profile-info p {
+    font-size: 11px;
+  }
+
+  /* ------------------------------------------
+     HERO
+  ------------------------------------------ */
+
+  .hero {
+    padding: 22px 18px;
+  }
+
+  .hero-left h1 {
+    font-size: 29px;
+  }
+
+  .hero-badge {
+    font-size: 11px;
+  }
+
+  /* ------------------------------------------
+     SEARCH
+  ------------------------------------------ */
+
+  .search-box input {
+    font-size: 13px;
+  }
+
+  .add-btn {
+    min-height: 48px;
+  }
+
+  /* ------------------------------------------
+     STATS
+  ------------------------------------------ */
+
+  .stat-card {
+    padding: 18px;
+  }
+
+  .stat-icon {
+    width: 50px;
+    height: 50px;
+  }
+
+  .stat-value {
+    font-size: 26px;
+  }
+
+  /* ------------------------------------------
+     ANALYTICS
+  ------------------------------------------ */
+
+  .chart-card,
+  .recent-activity-card {
+    padding: 18px;
+  }
+
+  .chart-header,
+  .recent-activity-header {
+    gap: 12px;
+  }
+
+  .chart-header h2,
+  .recent-activity-header h2 {
+    font-size: 20px;
+  }
+
+  /* ------------------------------------------
+     FOOTER
+  ------------------------------------------ */
+
+  .footer {
+    text-align: center;
+  }
+
+}
+
+/* ==========================================
+   VERY SMALL DEVICES
+========================================== */
+
+@media (max-width: 360px) {
+
+  .container {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+
+  .sidebar {
+    padding: 12px;
+  }
+
+  .sidebar-nav a {
+    padding: 10px 5px;
+
+    font-size: 11px;
+  }
+
+  .hero-left h1 {
+    font-size: 26px;
+  }
+
+  .section-title h2 {
+    font-size: 22px;
+  }
+
+}
